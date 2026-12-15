@@ -1,15 +1,14 @@
 {
-  "versionCode": 17,
-  "versionName": "1.1.7",
+  "versionCode": 18,
+  "versionName": "1.1.8",
   "downloadUrl": "https://github.com/kshsu-art/naixue-updates/releases/latest/download/naixue.apk",
   "mirrorUrls": [
     "https://gh-proxy.com/https://github.com/kshsu-art/naixue-updates/releases/latest/download/naixue.apk",
     "https://ghfast.top/https://github.com/kshsu-art/naixue-updates/releases/latest/download/naixue.apk"
   ],
   "changelog": [
-    "修复调用 Google Gemini OpenAI 兼容接口持续报网络连接超时的问题（放宽 connectTimeout 15s / readTimeout 90s，优先走跟随系统代理的 WebView fetch 通道）",
-    "自动识别 googleapis.com 接口并附带 reasoning_effort: low 与 stream: false，兼容多段 content 数组与空 usage 响应",
-    "优化错误透传：直接展示真实 HTTP 状态码与接口原始 error.message，不再笼统误报超时"
+    "Google Gemini 接口默认启用 reasoning_effort: none 彻底关闭多余思考延迟（不支持 none 的模型自动降级为 low），划词与客观题秒出结果",
+    "「说人话解释」弹窗自动渲染并清理 Markdown 双星号（**），排版更清爽自然"
   ],
   "updatedAt": "2026-12-15"
 }
