@@ -1,0 +1,11 @@
+{
+  "versionCode": 10,
+  "versionName": "1.1.0",
+  "downloadUrl": "https://github.com/kshsu-art/naixue-updates/releases/latest/download/naixue.apk",
+  "changelog": [
+    "新增全自动联网版本检测与极简更新弹窗",
+    "配置固定签名证书，支持后续版本直接无损覆盖安装",
+    "我的主页新增「检查更新」手动检测入口"
+  ],
+  "updatedAt": "2026-12-15"
+}
