@@ -1,15 +1,15 @@
 {
-  "versionCode": 14,
-  "versionName": "1.1.4",
+  "versionCode": 15,
+  "versionName": "1.1.5",
   "downloadUrl": "https://github.com/kshsu-art/naixue-updates/releases/latest/download/naixue.apk",
   "mirrorUrls": [
     "https://gh-proxy.com/https://github.com/kshsu-art/naixue-updates/releases/latest/download/naixue.apk",
     "https://ghfast.top/https://github.com/kshsu-art/naixue-updates/releases/latest/download/naixue.apk"
   ],
   "changelog": [
-    "全面兼容手机常开代理与国内直连两种网络环境，无需关闭代理即可检测并更新",
-    "新增 GitHub 零缓存实时接口，彻底消除 CDN 旧缓存误判「已是最新」",
-    "「立即更新」自动按当前网络环境优选官方直链或国内高速加速线路"
+    "修复版本更新后 AI 重排试卷、AI 答案解析与主观题批改缓存丢失或重复消耗 Token 的问题",
+    "改用 IndexedDB 事务原子补丁写入与向后兼容规范化，跨版本永久保留全部 AI 缓存",
+    "AI 批改与单题追问记录正式持久化至本地，并完整纳入 .zip 本地备份与恢复"
   ],
   "updatedAt": "2026-12-15"
 }
