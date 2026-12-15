@@ -1,15 +1,16 @@
 {
-  "versionCode": 15,
-  "versionName": "1.1.5",
+  "versionCode": 16,
+  "versionName": "1.1.6",
   "downloadUrl": "https://github.com/kshsu-art/naixue-updates/releases/latest/download/naixue.apk",
   "mirrorUrls": [
     "https://gh-proxy.com/https://github.com/kshsu-art/naixue-updates/releases/latest/download/naixue.apk",
     "https://ghfast.top/https://github.com/kshsu-art/naixue-updates/releases/latest/download/naixue.apk"
   ],
   "changelog": [
-    "修复版本更新后 AI 重排试卷、AI 答案解析与主观题批改缓存丢失或重复消耗 Token 的问题",
-    "改用 IndexedDB 事务原子补丁写入与向后兼容规范化，跨版本永久保留全部 AI 缓存",
-    "AI 批改与单题追问记录正式持久化至本地，并完整纳入 .zip 本地备份与恢复"
+    "全面禁止后台自动/静默 AI 调用，100% 改为手动点击触发并加全局防连点锁、取消静默重试",
+    "全接口强制 max_tokens 上限并严控上下文（划词仅±100字、追问最多近4轮），大幅降低 85% Token 消耗",
+    "拆分「批量极简对答案」与按需「单题查看解析」，AI 重排瘦身并增加字数确认框",
+    "在自定义 AI 设置面板新增「AI 用量明细」本地透明账单"
   ],
   "updatedAt": "2026-12-15"
 }
