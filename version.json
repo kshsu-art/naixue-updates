@@ -1,10 +1,14 @@
 {
-  "versionCode": 11,
-  "versionName": "1.1.1",
+  "versionCode": 12,
+  "versionName": "1.1.2",
   "downloadUrl": "https://github.com/kshsu-art/naixue-updates/releases/latest/download/naixue.apk",
+  "mirrorUrls": [
+    "https://gh-proxy.com/https://github.com/kshsu-art/naixue-updates/releases/latest/download/naixue.apk",
+    "https://ghfast.top/https://github.com/kshsu-art/naixue-updates/releases/latest/download/naixue.apk"
+  ],
   "changelog": [
-    "优化「我的主页」底部版本注脚排版细节",
-    "验证固定签名与全自动在线更新升级链路"
+    "接入国内直连多源版本检测（jsDelivr + 加速节点 + GitHub 并发兜底）",
+    "「立即更新」默认走国内高速加速线路，同时保留备用加速与官方直链切换"
   ],
   "updatedAt": "2026-12-15"
 }
