@@ -1,15 +1,14 @@
 {
-  "versionCode": 19,
-  "versionName": "1.1.9",
+  "versionCode": 20,
+  "versionName": "1.2.1",
   "downloadUrl": "https://github.com/kshsu-art/naixue-updates/releases/latest/download/naixue.apk",
   "mirrorUrls": [
     "https://gh-proxy.com/https://github.com/kshsu-art/naixue-updates/releases/latest/download/naixue.apk",
     "https://ghfast.top/https://github.com/kshsu-art/naixue-updates/releases/latest/download/naixue.apk"
   ],
   "changelog": [
-    "过滤 1.1 / 1.2 / 2.3 等多级章节小标题，不再误判为练习题；全题采用全局唯一 qId（q_0, q_1...）彻底根除重复题号导致的答案串台",
-    "Google Gemini 分段 AI 重排新增每段 3.5 秒防限流冷却间隔，HTTP 503/429 瞬时拥堵自动延迟 2.5 秒重试 1 次",
-    "全主观题且题干已含答题要点/参考答案时自动隐藏「AI 核对答案」提示条；做题页顶部粉色错误条支持完整换行显示状态码与原因"
+    "新增纯手动「已学会 / 未学会」学习状态标记：支持首页卡片「···」菜单与阅读/做题页一键切换，已学会资料自动沉底并展示低饱和度「✓ 已学会」徽章，首页新增「全部 / 未学会 / 已学会」筛选胶囊",
+    "新增首页资料重命名功能：在卡片「···」菜单点击「重命名」即可快速编辑标题，实时同步至首页、搜索结果、错题本与阅读/做题页并持久化保存"
   ],
   "updatedAt": "2026-12-15"
 }
