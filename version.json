@@ -1,16 +1,15 @@
 {
-  "versionCode": 16,
-  "versionName": "1.1.6",
+  "versionCode": 17,
+  "versionName": "1.1.7",
   "downloadUrl": "https://github.com/kshsu-art/naixue-updates/releases/latest/download/naixue.apk",
   "mirrorUrls": [
     "https://gh-proxy.com/https://github.com/kshsu-art/naixue-updates/releases/latest/download/naixue.apk",
     "https://ghfast.top/https://github.com/kshsu-art/naixue-updates/releases/latest/download/naixue.apk"
   ],
   "changelog": [
-    "全面禁止后台自动/静默 AI 调用，100% 改为手动点击触发并加全局防连点锁、取消静默重试",
-    "全接口强制 max_tokens 上限并严控上下文（划词仅±100字、追问最多近4轮），大幅降低 85% Token 消耗",
-    "拆分「批量极简对答案」与按需「单题查看解析」，AI 重排瘦身并增加字数确认框",
-    "在自定义 AI 设置面板新增「AI 用量明细」本地透明账单"
+    "修复调用 Google Gemini OpenAI 兼容接口持续报网络连接超时的问题（放宽 connectTimeout 15s / readTimeout 90s，优先走跟随系统代理的 WebView fetch 通道）",
+    "自动识别 googleapis.com 接口并附带 reasoning_effort: low 与 stream: false，兼容多段 content 数组与空 usage 响应",
+    "优化错误透传：直接展示真实 HTTP 状态码与接口原始 error.message，不再笼统误报超时"
   ],
   "updatedAt": "2026-12-15"
 }
