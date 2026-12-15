@@ -1,15 +1,15 @@
 {
-  "versionCode": 21,
-  "versionName": "1.2.2",
+  "versionCode": 22,
+  "versionName": "1.2.3",
   "downloadUrl": "https://github.com/kshsu-art/naixue-updates/releases/latest/download/naixue.apk",
   "mirrorUrls": [
     "https://gh-proxy.com/https://github.com/kshsu-art/naixue-updates/releases/latest/download/naixue.apk",
     "https://ghfast.top/https://github.com/kshsu-art/naixue-updates/releases/latest/download/naixue.apk"
   ],
   "changelog": [
-    "新增极简克制的「奶蛙」首页轻桌宠与低打扰互动动效（单击 Q 弹戳肚子、双击无声捧腹大笑、已学会/删除吞食、答错/取消探头、AI 重排摇摆等待），可在首页菜单与「我的主页」独立一键开关",
-    "新增首页资料 350ms 长按拖动排序、卡片「···」置顶/上移/下移快捷调序，以及「按名称/章节自然排序」与一键固化（第2章排在第10章前），同时保留已学会自动沉底",
-    "禁用首页资料卡片与标题长按系统文字复制菜单，长按拖动与滑动浏览更顺手"
+    "采用 @dnd-kit 彻底重写首页资料拖拽排序：支持 60fps 跟手浮起（DragOverlay）与柔和投影、周围卡片 200ms 丝滑上下让位动画、靠近边缘自动滚屏",
+    "优化日常长按手感：180ms 灵敏触发 + 10px 微抖容错 + 抓起微震提示，彻底告别短按失效或误判滚动",
+    "在「排序」菜单新增零延迟「手动调整顺序」模式：每张卡片左侧滑出 ≡ 抓手，0ms 按住即拖，点「完成」立即持久化并恢复极简首页"
   ],
   "updatedAt": "2026-12-16"
 }
