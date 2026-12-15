@@ -1,14 +1,15 @@
 {
-  "versionCode": 18,
-  "versionName": "1.1.8",
+  "versionCode": 19,
+  "versionName": "1.1.9",
   "downloadUrl": "https://github.com/kshsu-art/naixue-updates/releases/latest/download/naixue.apk",
   "mirrorUrls": [
     "https://gh-proxy.com/https://github.com/kshsu-art/naixue-updates/releases/latest/download/naixue.apk",
     "https://ghfast.top/https://github.com/kshsu-art/naixue-updates/releases/latest/download/naixue.apk"
   ],
   "changelog": [
-    "Google Gemini 接口默认启用 reasoning_effort: none 彻底关闭多余思考延迟（不支持 none 的模型自动降级为 low），划词与客观题秒出结果",
-    "「说人话解释」弹窗自动渲染并清理 Markdown 双星号（**），排版更清爽自然"
+    "过滤 1.1 / 1.2 / 2.3 等多级章节小标题，不再误判为练习题；全题采用全局唯一 qId（q_0, q_1...）彻底根除重复题号导致的答案串台",
+    "Google Gemini 分段 AI 重排新增每段 3.5 秒防限流冷却间隔，HTTP 503/429 瞬时拥堵自动延迟 2.5 秒重试 1 次",
+    "全主观题且题干已含答题要点/参考答案时自动隐藏「AI 核对答案」提示条；做题页顶部粉色错误条支持完整换行显示状态码与原因"
   ],
   "updatedAt": "2026-12-15"
 }
