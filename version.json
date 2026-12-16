@@ -1,15 +1,15 @@
 {
-  "versionCode": 22,
-  "versionName": "1.2.3",
+  "versionCode": 23,
+  "versionName": "1.2.4",
   "downloadUrl": "https://github.com/kshsu-art/naixue-updates/releases/latest/download/naixue.apk",
   "mirrorUrls": [
     "https://gh-proxy.com/https://github.com/kshsu-art/naixue-updates/releases/latest/download/naixue.apk",
     "https://ghfast.top/https://github.com/kshsu-art/naixue-updates/releases/latest/download/naixue.apk"
   ],
   "changelog": [
-    "采用 @dnd-kit 彻底重写首页资料拖拽排序：支持 60fps 跟手浮起（DragOverlay）与柔和投影、周围卡片 200ms 丝滑上下让位动画、靠近边缘自动滚屏",
-    "优化日常长按手感：180ms 灵敏触发 + 10px 微抖容错 + 抓起微震提示，彻底告别短按失效或误判滚动",
-    "在「排序」菜单新增零延迟「手动调整顺序」模式：每张卡片左侧滑出 ≡ 抓手，0ms 按住即拖，点「完成」立即持久化并恢复极简首页"
+    "新增基于 Supabase 的可选「纯用户名 + 密码」云端账号与多设备（手机/平板）双向增量云同步，默认仍保持 100% 本地离线游客模式",
+    "升级本地 IndexedDB 支持软删除墓碑（deletedAt）与 Last-Write-Wins（最新时间戳优先）合并，防止已删资料跨设备复活，登录自动保留并合并本机现有资料",
+    "新增 2500ms 防抖自动推送、启动静默同步及独立「同步自定义 AI 接口配置」隐私开关（默认关闭保护 API Key）；退出登录绝不清空本地资料"
   ],
   "updatedAt": "2026-12-16"
 }
